@@ -1,4 +1,4 @@
-# Wayback Go Downloader
+# Wayback-Go
 
 A command-line tool to download websites from the Wayback Machine, re-written in Go.
 
@@ -23,7 +23,7 @@ To install `wayback-go`, you need to have Go installed on your system (Go 1.16 o
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/your-username/wayback-go.git # Replace with actual repo URL
+    git clone https://github.com/Cat-Ling/wayback-go.git
     cd wayback-go
     ```
 2.  **Build the executable:**
